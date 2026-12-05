@@ -108,6 +108,7 @@ paths:
             example: '-'
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
